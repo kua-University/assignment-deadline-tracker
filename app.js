@@ -22,7 +22,9 @@ function renderAssignments() {
   list.innerHTML = "";
   assignments.forEach((a) => {
     const li = document.createElement("li");
-    li.innerHTML = <span><strong>${a.title}</strong> (${a.course}) — Due: ${a.dueDate}</span><span>${a.priority}</span>;
+    const badgeClass = `badge-${a.priority.toLowerCase()}`;
+    li.innerHTML = `<span><strong>${a.title}</strong> (${a.course}) — Due: ${a.dueDate}</span><span class="badge ${badgeClass}">${a.priority}</span>`;
     list.appendChild(li);
   });
+}
 }
