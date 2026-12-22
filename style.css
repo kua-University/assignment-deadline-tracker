@@ -50,3 +50,16 @@ li {
   justify-content: space-between;
   align-items: center;
 }
+.badge-high{
+  color:lightblue;
+  
+}
+.badge-medium
+{
+   color:lightgreen;
+}
+.badge-low
+{
+   color:pink;
+  
+}
